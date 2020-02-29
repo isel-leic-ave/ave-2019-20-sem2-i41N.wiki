@@ -30,13 +30,11 @@ Comandos básicos da ferramenta de controlo de versões git:
   - Funcionalidade (bibliotecas)
 - _Assembly_ como unidade de distribuição; constituição dum _assembly_ e seu processamento 
 - Metadata; namespace `System.Reflection`
-- Constituição das tabelas de metadata; três tipos de tabelas: _definition_, _reference_, e _manifest tables_
 - Exemplo: classes `Point` e `TestPoint`; ferramentas de compilação; visualização da metadata usando a ferramenta `ildasm`
-- Assemblies, manifestos e Módulos
 - Análise do CIL presente em assemblies e módulos usando a ferramenta ILDASM (exemplo: `Point.dll` e `TestPoint.dll`)
 
 **Exercícios**
-- Resolver Exercícios 1 e 2 (ver Wiki)
+- Instalar Visual Studio/Rider/MonoDevelop - Exercício 1 (ver Wiki)
 
 Leitura:
 
