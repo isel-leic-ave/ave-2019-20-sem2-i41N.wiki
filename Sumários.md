@@ -65,6 +65,8 @@ Semana 2 - Aula 4 e 5 - 6/Mar/2020
 - Análise do CIL presente em assemblies e módulos usando a ferramenta ILDASM
 - Processamento de CIL (Common Intermediate Language)
   - Ex: efetuar as operações 10+20-5 em CIL
+- Diretiva IL `.maxstack`
+  - URL: [why-is-the-maxstack-directive-optional-in-msil-code](https://stackoverflow.com/questions/9846022/why-is-the-maxstack-directive-optional-in-msil-code)
 - Estudo de construções básicas da linguagem IL (programas `Branches.il`, `Loops.il`, `Methods.il`)
 - Interoperabilidade entre linguagens; exemplo envolvendo as linguagens C++/CLI, C# e VB.Net
   - importância da representação intermédia, metadata, CTS (Common Type System) e dos compiladores .Net
