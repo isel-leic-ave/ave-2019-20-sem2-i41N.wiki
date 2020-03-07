@@ -58,3 +58,34 @@ Leitura:
 
 - Essential .NET: Cap. 4 (metadata)
 - CLR via C#: Caps. 1 e 2
+
+Semana 2 - Aula 4 e 5 - 6/Mar/2020
+====================================
+
+- Análise do CIL presente em assemblies e módulos usando a ferramenta ILDASM
+- Processamento de CIL (Common Intermediate Language)
+  - Ex: efetuar as operações 10+20-5 em CIL
+- Estudo de construções básicas da linguagem IL (programas `Branches.il`, `Loops.il`, `Methods.il`)
+- Interoperabilidade entre linguagens; exemplo envolvendo as linguagens C++/CLI, C# e VB.Net
+  - importância da representação intermédia, metadata, CTS (Common Type System) e dos compiladores .Net
+- _Safe code_, _Verifier_ e ferramenta `PEVerify.exe`
+  - Alteração de código CIL de assembly adicionando um inteiro ao stack de modo a que o stack fique inválido; assemblagem de ficheiros CIL usando `ilasm`
+
+Leitura:
+    
+Essential .NET: Cap. 4 (metadata)
+CLR via C#: Caps. 1 e 2
+
+**Exercícios**
+- Resolver Exercício 2 (ver Wiki)
+
+Semana 3 - Aula 6 - 10/Mar/2020
+====================================
+
+
+Semana 3 - Aula 7 e 8 - 13/Mar/2020
+====================================
+
+
+- 2ª Parte da aula é Prática
+
