@@ -100,10 +100,67 @@ Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
 CLR via C#: Caps. 1 e 2
 
 
-Semana 3 - Aula 7 e 8 - 13/Mar/2020
+Semana 3 - 13/Mar/2020
 ====================================
 
+_Não houve aula (suspensão de aulas devido ao surto de COVID-19)_
 
-- 2ª Parte da aula é Prática
-  - esclarecimentos de dúvidas sobre exercícios 2 a 4 no Wiki **Exercícios**
+Semana 4 - 16/Mar/2020 a 20/Mar/2020
+====================================
+
+_Não houve aulas (suspensão de aulas devido ao surto de COVID-19)_
+
+
+Semana 5 - Aula 7 - 24/Mar/2020
+====================================
+
+- Propriedades _parameter less_, automáticas (C# 3.0) e _indexers_ (_parameter full_); análise do CIL gerado
+- Introdução ao estudo do _Common Type System_ (CTS) e Reflexão
+  - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
+  - O tipo `System.Type`
+  - método `Object::GetType` e operador `typeof`
+- _Reflection Object Model_
+  - `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+  - `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+  
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+[https://videoconf-colibri.zoom.us/rec/share/9eJoAbL89UZOa6_vrxr0Rr8iQp3gX6a81ykfrKIEzUfozlxxITMWdrTZGdyz3UdP?startTime=1585074942000](https://videoconf-colibri.zoom.us/rec/share/9eJoAbL89UZOa6_vrxr0Rr8iQp3gX6a81ykfrKIEzUfozlxxITMWdrTZGdyz3UdP?startTime=1585074942000)
+
+Semana 5 - Aula 8 e 9 - 27/Mar/2020
+====================================
+
+- _Reflection Object Model_
+  - `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+  - `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+  - Classe `Activator`
+  - _Custom Attributes_; 
+    - Papel dos _custom attributes_ como forma de expressão de intenções
+    - Definição de novos atributos:
+      - Parâmetros de atributos
+      - Persistência dos _custom attributes_ na metadata
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+    - `GetCustomAttribute()` e `GetCustomAttributes()`
+- Exemplo de utilização de _Custom Attributes_
+- Aula Prática para apoio ao 1.º Trabalho
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+
+
+Semana 5 - Aula 10 - 28/Mar/2020 - 15:00-16:30
+====================================
+
+- Aula Prática (de compensação) para apoio ao 1.º Trabalho
+
+
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
 
