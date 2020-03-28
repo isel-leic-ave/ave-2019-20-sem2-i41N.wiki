@@ -147,7 +147,7 @@ Semana 5 - Aula 8 e 9 - 27/Mar/2020
   - Inspeção de _custom attributes_ em tempo de execução
     - `GetCustomAttribute()` e `GetCustomAttributes()`
 - Exemplo de utilização de _Custom Attributes_
-- **Segunda parte: Aula Prática para apoio ao 1.º Trabalho**
+- Segunda parte: Aula Prática para apoio ao 1.º Trabalho
 
 Leitura:
 
