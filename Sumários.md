@@ -147,14 +147,14 @@ Semana 5 - Aula 8 e 9 - 27/Mar/2020
   - Inspeção de _custom attributes_ em tempo de execução
     - `GetCustomAttribute()` e `GetCustomAttributes()`
 - Exemplo de utilização de _Custom Attributes_
-- Aula Prática para apoio ao 1.º Trabalho
+- **Segunda parte: Aula Prática para apoio ao 1.º Trabalho**
 
 Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
 
-**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
-
+**Link para Aula gravada na _Zoom cloud_ (Disponível por 30 dias apenas):**
+[https://videoconf-colibri.zoom.us/rec/share/_cVxMOr61k5LWNLM1xHGfIwaN6Hraaa81iUe_KEOzEtPZQYP6P331UpQ5l8rL37L?startTime=1585339509000](https://videoconf-colibri.zoom.us/rec/share/_cVxMOr61k5LWNLM1xHGfIwaN6Hraaa81iUe_KEOzEtPZQYP6P331UpQ5l8rL37L?startTime=1585339509000)
 
 Semana 5 - Aula 10 - 28/Mar/2020 - 15:00-16:30
 ====================================
@@ -162,5 +162,20 @@ Semana 5 - Aula 10 - 28/Mar/2020 - 15:00-16:30
 - Aula Prática (de compensação) para apoio ao 1.º Trabalho
 
 
-**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+Semana 6 - Aula 11 - 31/Mar/2020
+====================================
+- ...
+
+
+Semana 6 - Aula 12 e 13 - 3/Abr/2020
+====================================
+
+- ...
+- Segunda parte: Aula Prática para apoio ao 1.º Trabalho
+
+
+Semana 6 - Aula 14 - 4/Abr/2020 - 15:00-16:30
+====================================
+
+- Aula Prática (de compensação) para apoio ao 1.º Trabalho
 
