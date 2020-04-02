@@ -164,7 +164,25 @@ Semana 5 - Aula 10 - 28/Mar/2020 - 15:00-16:30
 
 Semana 6 - Aula 11 - 31/Mar/2020
 ====================================
-- ...
+- Conclusão do estudo de _custom attributes_
+  - Definição de atributos; construtores e _named parameters_ (pares chave-valor)
+  - Persistência dos _custom attributes_ na metadata
+  - Inspeção de _custom attributes_ em tempo de execução
+    - `IsDefined()` versus `GetCustomAttribute()` e `GetCustomAttributes()`
+  - Atributo `AttributeUsageAttribute`; restrição sobre o `target` e `AllowMultiple`; definição de parâmetros (diapositivos 16-22 de Reflexao.pdf aula anterior)
+- Estudo do _Common Type System_ (CTS)
+  - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+  - manipulação de tipos referência e tipos valor
+- **T.P.C.** - Resolver exercício 5, 6 e 7 no Wiki **Exercícios**
+
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+
+[https://videoconf-colibri.zoom.us/rec/share/5ZNsA-GspzlIT9Lo4mj4evM9J5buX6a823RN8_texR31fMnKe2M0t4et2UQxZQPd?startTime=1585676141000](https://videoconf-colibri.zoom.us/rec/share/5ZNsA-GspzlIT9Lo4mj4evM9J5buX6a823RN8_texR31fMnKe2M0t4et2UQxZQPd?startTime=1585676141000)
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+- MSDN (`System.Reflection.Emit`)
 
 
 Semana 6 - Aula 12 e 13 - 3/Abr/2020
