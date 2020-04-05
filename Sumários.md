@@ -175,21 +175,34 @@ Semana 6 - Aula 11 - 31/Mar/2020
   - manipulação de tipos referência e tipos valor
 - **T.P.C.** - Resolver exercício 5, 6 e 7 no Wiki **Exercícios**
 
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+
 **Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
 
 [https://videoconf-colibri.zoom.us/rec/share/5ZNsA-GspzlIT9Lo4mj4evM9J5buX6a823RN8_texR31fMnKe2M0t4et2UQxZQPd?startTime=1585676141000](https://videoconf-colibri.zoom.us/rec/share/5ZNsA-GspzlIT9Lo4mj4evM9J5buX6a823RN8_texR31fMnKe2M0t4et2UQxZQPd?startTime=1585676141000)
 
-Leitura:
-
-- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
-- MSDN (`System.Reflection.Emit`)
 
 
 Semana 6 - Aula 12 e 13 - 3/Abr/2020
 ====================================
 
-- ...
+- Geração de código intermédio (em tempo de execução ou não); motivação; Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
 - Segunda parte: Aula Prática para apoio ao 1.º Trabalho
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+
+
+**Link para Aula gravada na Zoom cloud (Disponível por 20 dias apenas):**
+
+Princípio da aula
+
+[Resto da aula](https://videoconf-colibri.zoom.us/rec/share/99ApDpLV02pLRKPI5W7dda0dJ9u7eaa81ihP8vEInh3vA4iSYG8-ZHLl8qc4SK8s?startTime=1585943249000)
+
 
 
 Semana 6 - Aula 14 - 4/Abr/2020 - 15:00-16:30
