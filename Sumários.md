@@ -199,7 +199,7 @@ Leitura:
 
 **Link para Aula gravada na Zoom cloud (Disponível por 20 dias apenas):**
 
-Princípio da aula
+[Princípio da aula](https://github.com/isel-leic-ave/ave-2019-20-sem2-i41N/blob/master/Semana%206/Aula%2012-13/zoom_aula12-13_principio.mp4)
 
 [Resto da aula](https://videoconf-colibri.zoom.us/rec/share/99ApDpLV02pLRKPI5W7dda0dJ9u7eaa81ihP8vEInh3vA4iSYG8-ZHLl8qc4SK8s?startTime=1585943249000)
 
