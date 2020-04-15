@@ -210,3 +210,29 @@ Semana 6 - Aula 14 - 4/Abr/2020 - 15:00-16:30
 
 - Aula Prática (de compensação) para apoio ao 1.º Trabalho
 
+Semana 7 - Aula 15 - 14/Abr/2020
+====================================
+
+- Conclusão da aula anterior
+  - Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+- Exemplos de emissão de método `Main`; 
+- _box_ e _unbox_ (introdução); emissão da instrução `box System.Int32`
+- Implementação de um _logger_ usando emissão de código IL
+  - Implementação de classes C# _hard-coded_ `LoggerForInfo` e `LoggerForUser` que fazem _logging_ direto (sem usar reflexão) e admitindo que os _custom attributes_ dos tipos `Info` e `User` se mantêm constantes.
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+
+**Link para Aula gravada na Zoom cloud (Disponível por 20 dias apenas):**
+[https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA?startTime=1586885743000](https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA?startTime=1586885743000)
+
+Semana 7 - Aula 16 e 17 - 17/Abr/2020
+====================================
+
+
+Semana 7 - Aula 18 - 18/Abr/2020 - 15:00-16:30
+====================================
+
+
+- Aula Prática (de compensação) para apoio ao 2.º Trabalho
