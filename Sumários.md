@@ -225,7 +225,7 @@ Leitura:
 - MSDN (`System.Reflection.Emit`)
 
 **Link para Aula gravada na Zoom cloud (Disponível por 20 dias apenas):**
-[https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA?startTime=1586885743000](https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA?startTime=1586885743000)
+[https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA](https://videoconf-colibri.zoom.us/rec/share/5tE2LJbd9EZOa4nRzGHvdqMRD6j6X6a80XMXq_sFmk6uXCugszBJO1F9g8oXiubA)
 
 Semana 7 - Aula 16 e 17 - 17/Abr/2020
 ====================================
