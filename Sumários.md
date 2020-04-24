@@ -244,9 +244,37 @@ Leitura:
 - CLR Via C#, Ch. 23 - _Assembly Loading_
 - [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
 
-
-
 Semana 7 - Aula 18 - 18/Abr/2020 - 15:00-16:30
 ====================================
 
 - Aula Prática (de compensação) para apoio ao 2.º Trabalho
+
+Semana 8 - Aula 19 - 21/Abr/2020
+====================================
+
+- Aula Prática para apoio ao 2.º Trabalho
+
+
+Semana 8 - Aula 20 e 21 - 24/Abr/2020
+====================================
+
+- Coerção de tipos dinâmica, _down-casting_ e _side-casting_
+- Operadores `isinst` e `castclass`
+- Campos `readonly` e `const`
+- `struct` `enum`
+- `initobj` e `newobj`
+- Passagem de parâmetros por referência `ref` e `out`
+  - Exemplo de método que realiza a troca de duas _strings_
+  - Detalhe das operações `ldind.ref` e `stind.ref`
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields,
+
+
+
+Semana 8 - 25/Abr/2020 - 15:00-16:30
+====================================
+
+- Aula de dúvidas para apoio ao 2.º Trabalho
