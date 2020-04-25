@@ -265,14 +265,15 @@ Semana 8 - Aula 20 e 21 - 24/Abr/2020
   - Exemplo com tipo valor implementando métodos de instância
   - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
   - Detalhe das operações `box` e `unbox.any`
-  - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
-- **T.P.C.** - Resolver exercício 7 no Wiki **Exercícios**
+- **T.P.C.** - Resolver exercícios 8 e 10 no Wiki **Exercícios**
 
 Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
-
+- [https://stackoverflow.com/questions/39914845/why-does-unbox-any-not-provide-a-helpful-exception-text-the-way-castclass-do](https://stackoverflow.com/questions/39914845/why-does-unbox-any-not-provide-a-helpful-exception-text-the-way-castclass-do)
+- [https://stackoverflow.com/questions/1583050/performance-surprise-with-as-and-nullable-types](https://stackoverflow.com/questions/1583050/performance-surprise-with-as-and-nullable-types)
+- [https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.unbox_any?redirectedfrom=MSDN&view=netcore-3.1](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.unbox_any?redirectedfrom=MSDN&view=netcore-3.1)
 
 
 Semana 8 - 25/Abr/2020 - 15:00-16:30
