@@ -280,3 +280,53 @@ Semana 8 - 25/Abr/2020 - 15:00-16:30
 ====================================
 
 - Aula de dúvidas para apoio ao 2.º Trabalho
+
+
+Semana 9 - Aula 22 - 28/Abr/2020
+====================================
+
+- Aula de dúvidas para apoio ao 2.º Trabalho
+
+Semana 10 - Aula 23 - 5/Mai/2020
+====================================
+- Continuação da última aula;
+- _box_ e _unbox_
+  - Exemplo com tipo valor implementando métodos de instância
+  - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
+  - Detalhe das operações `box` e `unbox.any`
+  - Exemplo de como afetar versão _boxed_ localizada no _heap_ usando método de interface
+- Identidade vs. Igualdade: 
+  - `Equals` vs `ReferenceEquals`
+- **T.P.C.** - Resolver exercício 9 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+
+
+
+Semana 10 - Aula 24 e 25 - 8/Mai/2020
+====================================
+
+- Continuação da última aula;
+- `Equals` vs `ReferenceEquals`
+  Análise de diferentes formas de implementar o método `Equals` e seus problemas na presença de classes derivadas.
+- Implementação de igualdade em objetos e valores
+  - Método `Equals` em `System.ValueType`
+  - Cuidados a ter na redefinição do método `Equals`
+- Cuidados a ter na redefinição do método `GetHashCode`
+- Redefinição (_override_) de métodos de `System.Object` em tipos valor e cuidados a ter para eliminar operações de _boxing_ 
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+Leitura:
+- Ligações sobre os métodos `Equals` e `GetHashCode`:
+  - [https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal](https://stackoverflow.com/questions/5443136/are-two-java-objects-with-same-hashcodes-not-necessarily-equal)
+  - [https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html](https://docs.oracle.com/javase/tutorial/java/IandI/objectclass.html)
+  - [https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique](https://stackoverflow.com/questions/7425142/what-is-hashcode-used-for-is-it-unique)
+  - [https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode](https://stackoverflow.com/questions/263400/what-is-the-best-algorithm-for-an-overridden-system-object-gethashcode)
+  - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
+  - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
+  - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
+
