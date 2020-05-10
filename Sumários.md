@@ -317,6 +317,8 @@ Semana 10 - Aula 24 e 25 - 8/Mai/2020
 - Cuidados a ter na redefinição do método `GetHashCode`
 - Redefinição (_override_) de métodos de `System.Object` em tipos valor e cuidados a ter para eliminar operações de _boxing_ 
 
+- **T.P.C.** - Resolver exercício 11 no Wiki **Exercícios**
+
 Leitura:
 
 - Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
