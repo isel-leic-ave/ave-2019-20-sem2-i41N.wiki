@@ -357,7 +357,6 @@ Semana 11 - Aula 27 e 28 - 15/Mai/2020
   - Demonstração da verificação feita por `callvirt`
   - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
   - Atributos de métodos: `virtual`, `abstract` e `override`
-
 - Introdução ao _delegates_
   - _Delegates_ em C#
 - Associação de métodos a _delegates_
