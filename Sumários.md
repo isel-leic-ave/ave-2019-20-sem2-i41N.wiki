@@ -332,3 +332,44 @@ Leitura:
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
 
+Semana 11 - Aula 26 - 12/Mai/2020
+====================================
+
+- Conclusão da aula anterior:
+  - Cuidados a ter na redefinição do método `GetHashCode`
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);  
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilatio
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
+
+Semana 11 - Aula 27 e 28 - 15/Mai/2020
+====================================
+
+- Continuação da aula anterior;
+- Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);  
+  - Demonstração da chamada a um método da base virtual com a instrução `callvirt`, resultando num ciclo infinito
+  - Demonstração da verificação feita por `callvirt`
+  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+  - Atributos de métodos: `virtual`, `abstract` e `override`
+
+- Introdução ao _delegates_
+  - _Delegates_ em C#
+- Associação de métodos a _delegates_
+  - Métodos estáticos e de instância
+- _lambda functions_
+  - exemplo
+- **T.P.C.** - Resolver exercício 12 no Wiki **Exercícios** 
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilatio
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+
+
