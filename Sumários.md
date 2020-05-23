@@ -408,3 +408,24 @@ Semana 12 - 23/Mai/2020 - 15:00-16:30
 
 - Aula de dúvidas para apoio ao 3.º Trabalho
 
+
+Semana 13 - Aula 32 - 26/Mai/2020
+====================================
+
+- Aula Prática para apoio ao 3.º Trabalho
+
+Semana 13 - Aula 33 e 34 - 29/Mai/2020
+====================================
+
+- ...
+
+
+Semana 13 - 30/Mai/2020 - 15:00-16:30
+====================================
+
+- Aula de dúvidas para apoio ao 3.º Trabalho
+
+
+
+
+
