@@ -371,4 +371,40 @@ Leitura:
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocation
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 
+Semana 12 - Aula 29 - 19/Mai/2020
+====================================
+
+- Aula Prática para apoio ao 3.º Trabalho
+
+Semana 12 - Aula 30 e 31 - 22/Mai/2020
+====================================
+
+- Continuação do estudo dos _delegates_
+  - _Delegates_ anónimos e _lambda functions_
+  - _Delegates_ genéricos: `Action`, `Func`, `Predicate` e `Converter`; exemplos.
+- Análise do código gerado quando se cria e invoca um _delegate_; método `Invoke` e _opcode_ `ldftn`
+- Análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático; captura de contexto
+- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
+- Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
+- Interface `IDisposable`; 
+- Primitiva `using`;
+- Iteradores _eager_ e _lazy_; keyword `yield`
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
+
+Ligações:
+- _Delegate_ [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action?view=netframework-4.8)
+- _Delegate_ [Func](https://docs.microsoft.com/en-us/dotnet/api/system.func-1?view=netframework-4.8)
+- _Delegate_ [Predicate](https://docs.microsoft.com/en-us/dotnet/api/system.predicate-1?view=netframework-4.8)
+- _Delegate_ [Converter](https://docs.microsoft.com/en-us/dotnet/api/system.converter-2?view=netframework-4.8)
+
+
+Semana 12 - 23/Mai/2020 - 15:00-16:30
+====================================
+
+- Aula de dúvidas para apoio ao 3.º Trabalho
 
