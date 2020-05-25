@@ -424,7 +424,6 @@ Semana 13 - Aula 33 e 34 - 29/Mai/2020
     - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
     - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
 - Co-variância e contra-variância de _delegates_
-
 - **T.P.C.** - Resolver exercícios 13 e 14 no Wiki **Exercícios** 
 
 
