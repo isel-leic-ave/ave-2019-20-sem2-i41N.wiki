@@ -419,7 +419,7 @@ Semana 13 - Aula 33 e 34 - 29/Mai/2020
 
 - Iteradores _eager_ e _lazy_; keyword `yield`; corrotinas; aspetos de implementação de iteradores que usam construção `yield`
 - Exemplos usando iteradores
--Conclusão do estudo de delegates
+- Conclusão do estudo de delegates
   - _Delegates_ anónimos e _lambda functions_
     - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
     - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
