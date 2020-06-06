@@ -453,24 +453,13 @@ Semana 14 - Aula 36 e 37 - 5/Jun/2020
 
 - Exercício usando métodos de extensão: método `SelectMany` de `IEnumerable<T>`
 - Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão
-- Introdução ao estudo dos Genéricos
-  - tipos e métodos genéricos
-  - constrangimentos usando cláusula `where`
-  - _Open_ e _closed types_
-  - _Arrays_ genéricos
-  - Tipos e métodos genéricos
-  - _Delegates_ genéricos
-- Exercícios: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios usando _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+- 2ª Parte da aula: Aula Prática para apoio ao 3.º Trabalho
   
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 10 Properties
 - MSDN
 - [SelectMany example](https://msdn.microsoft.com/en-us/library/bb534336(v=vs.110).aspx)
-- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
-- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
-- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
-- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
 
 
 Semana 14 - 6/Jun/2020 - 15:00-16:30
@@ -482,26 +471,41 @@ Semana 14 - 6/Jun/2020 - 15:00-16:30
 Semana 15 - Aula 38 - 9/Jun/2020
 ====================================
 
-- Implementação de genéricos na CIL
-- Tipos anuláveis (_nullable value types_); exemplos
-- Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
-- Introdução ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; 
+- Introdução ao estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+  - _Open_ e _closed types_
+  - _Arrays_ genéricos
+  - Tipos e métodos genéricos
+  - _Delegates_ genéricos
+- Exercícios: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios usando _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+  
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
+- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
+- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
+
 
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
-- Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
 
 
 Semana 15 - Aula 39 e 40 - 9/Jun/2020
 ====================================
 
-- Continuação ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
+- Implementação de genéricos na CIL
+- Tipos anuláveis (_nullable value types_); exemplos
+- Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
+- Estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
   - Aspetos de desempenho de `Finalize`; Finalização explícita (método `Dispose`); Padrão _disposable_; método `GC.SuppressFinalize`
   - Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
 
 Leitura:
 
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
 - Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
 
 
