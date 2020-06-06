@@ -451,7 +451,9 @@ Semana 14 - Aula 35 - 2/Jun/2020
 Semana 14 - Aula 36 e 37 - 5/Jun/2020
 ====================================
 
-- Exercício usando métodos de extensão: método `SelectMany` de `IEnumerable<T>`
+- Exercício usando métodos de extensão: 
+  - métodos `SelectMany`, `Where` e `First` de `IEnumerable<T>`
+  - Análise da interação de chamadas `MoveNext` de iteradores `yield` encadeados
 - Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão
 - 2ª Parte da aula: Aula Prática para apoio ao 3.º Trabalho
   
