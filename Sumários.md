@@ -478,9 +478,8 @@ Semana 15 - Aula 38 - 9/Jun/2020
   - constrangimentos usando cláusula `where`
   - _Open_ e _closed types_
   - _Arrays_ genéricos
-  - Tipos e métodos genéricos
   - _Delegates_ genéricos
-- Exercícios: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios usando _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+  - Implementação de genéricos na CIL
   
 Leitura:
 
@@ -498,7 +497,7 @@ Leitura:
 Semana 15 - Aula 39 e 40 - 9/Jun/2020
 ====================================
 
-- Implementação de genéricos na CIL
+- Exercícios: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios usando _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
 - Tipos anuláveis (_nullable value types_); exemplos
 - Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
 - Estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; Finalização de objetos; Finalização implícita (método `Finalize`)
