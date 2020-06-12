@@ -507,6 +507,7 @@ Semana 15 - Aula 39 e 40 - 9/Jun/2020
 Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [https://stackoverflow.com/questions/4776218/why-do-queuet-and-stackt-not-implement-icollectiont](https://stackoverflow.com/questions/4776218/why-do-queuet-and-stackt-not-implement-icollectiont)
 - Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
 
 
